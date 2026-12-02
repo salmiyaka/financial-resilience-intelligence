@@ -1,0 +1,25 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments and secrets
+venv/
+.env
+.env/
+
+# HCES household-level data
+datasets/raw/
+datasets/processed/
+
+# Household-level reports
+reports/*.csv
+
+# Generated model files
+models/*.pkl
+models/*.joblib
+
+# System files
+.DS_Store
+Thumbs.db
